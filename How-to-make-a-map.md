@@ -4,5 +4,4 @@ Here you will find all the requirements to make a map for boneEngine.
 - Godot 3.X
 - Knowledge of GDScript
 - Basic understanding of Godot
-</br>
 ### Hello
